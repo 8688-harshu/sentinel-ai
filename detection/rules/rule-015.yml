@@ -1,0 +1,8 @@
+detection:
+  selection:
+    raw_log: net user /add
+id: rule-015
+level: medium
+tags:
+- attack.t1136
+title: Account Creation

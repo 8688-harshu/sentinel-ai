@@ -1,0 +1,3 @@
+CONFIDENTIAL: List of compromised C2 servers and internal security keys.
+Key_01: s3cr3t_p4ss_99
+Target: ep-silent-credit-aiuki0k8.aws.neon.tech

@@ -1,0 +1,9 @@
+detection:
+  selection:
+    destination_port: 4444
+    event_type: network_outbound
+id: rule-007
+level: high
+tags:
+- attack.t1071
+title: C2 Beaconing Pattern

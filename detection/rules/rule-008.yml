@@ -1,0 +1,9 @@
+detection:
+  selection:
+    bytes_sent:
+      gt: 100000000
+id: rule-008
+level: critical
+tags:
+- attack.t1048
+title: Data Exfiltration

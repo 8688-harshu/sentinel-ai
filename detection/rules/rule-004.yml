@@ -1,0 +1,10 @@
+detection:
+  selection:
+    raw_log:
+    - vssadmin
+    - delete shadows
+id: rule-004
+level: critical
+tags:
+- attack.t1490
+title: Ransomware Shadow Copy Deletion

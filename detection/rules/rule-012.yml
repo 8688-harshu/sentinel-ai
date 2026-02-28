@@ -1,0 +1,9 @@
+detection:
+  selection:
+    domain: .onion
+    event_type: dns_query
+id: rule-012
+level: high
+tags:
+- attack.t1071.004
+title: DNS Tunneling

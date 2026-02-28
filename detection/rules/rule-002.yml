@@ -1,0 +1,10 @@
+detection:
+  selection:
+    raw_log:
+    - -enc
+    - -EncodedCommand
+id: rule-002
+level: medium
+tags:
+- attack.t1059.001
+title: PowerShell Encoded Command

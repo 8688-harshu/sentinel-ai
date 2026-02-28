@@ -1,0 +1,11 @@
+{
+    "database": {
+        "host": "db-prod-01.internal",
+        "user": "app_read",
+        "password": "IMY8PL1tW@"
+    },
+    "aws": {
+        "access_key": "AKIAUYKXWpdbkQDfWsyC",
+        "secret_key": "4c2c22c85bb4d941ab02947306503bbae01a494bb021d6cfe30282fb49e78c31"
+    }
+}

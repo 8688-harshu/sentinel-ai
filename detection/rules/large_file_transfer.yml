@@ -1,0 +1,8 @@
+title: Large File Transfer
+level: medium
+logsource:
+    product: firewall
+detection:
+    selection:
+        bytes_out|gt: 100000000
+    condition: selection

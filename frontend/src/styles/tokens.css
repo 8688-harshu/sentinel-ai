@@ -1,0 +1,58 @@
+:root {
+    /* Backgrounds — layered darkness */
+    --void: #03050a;
+    /* deepest black */
+    --base: #070c14;
+    /* main background */
+    --surface: #0a1220;
+    /* cards */
+    --elevated: #0e1a2e;
+    /* elevated cards */
+    --overlay: #132238;
+    /* hover states */
+    --border: #1c2f4a;
+    /* subtle borders */
+    --border-bright: #2a4a7a;
+    /* active borders */
+
+    /* Accent Colors — precise and purposeful */
+    --acid-cyan: #00fff0;
+    /* primary — actions, links */
+    --dim-cyan: #00a8a0;
+    /* secondary cyan */
+    --toxic-green: #39ff14;
+    /* success, safe, online */
+    --dim-green: #1a7a08;
+    /* secondary green */
+    --alarm-red: #ff0033;
+    /* critical alerts */
+    --hot-orange: #ff4500;
+    /* high severity */
+    --amber: #ffb300;
+    /* medium/warning */
+    --blue: #0080ff;
+    /* info, links */
+    --ghost-purple: #8b5cf6;
+    /* AI/ML indicators */
+
+    /* Text */
+    --text-100: #f0f4ff;
+    /* primary text */
+    --text-200: #8899bb;
+    /* secondary */
+    --text-300: #445577;
+    /* dimmed/disabled */
+    --text-code: #a8d8ea;
+    /* monospace data */
+
+    /* Semantic */
+    --critical: var(--alarm-red);
+    --high: var(--hot-orange);
+    --medium: var(--amber);
+    --low: var(--toxic-green);
+    --info: var(--acid-cyan);
+
+    /* Shadows */
+    --glow-cyan: 0 0 10px rgba(0, 255, 240, 0.3);
+    --glow-red: 0 0 10px rgba(255, 0, 51, 0.4);
+}

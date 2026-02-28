@@ -1,0 +1,112 @@
+@import './tokens.css';
+@import './animations.css';
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--base);
+    color: var(--text-100);
+    font-family: 'IBM Plex Sans', sans-serif;
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.orbitron {
+    font-family: 'Orbitron', sans-serif;
+}
+
+.ibm-mono {
+    font-family: 'IBM Plex Mono', monospace;
+}
+
+.ibm-sans {
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--void);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-bright);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--acid-cyan);
+}
+
+/* Background Effects */
+.app-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-image:
+        linear-gradient(rgba(0, 255, 240, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 240, 0.02) 1px, transparent 1px);
+    background-size: 32px 32px;
+}
+
+.app-container::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(0deg,
+            transparent,
+            transparent 2px,
+            rgba(0, 0, 0, 0.03) 2px,
+            rgba(0, 0, 0, 0.03) 4px);
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.noise-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.05;
+    pointer-events: none;
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48ZmlsdGVyIGlkPSJuIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iMC42NSIgbnVtT2N0YXZlcz0iMyIgc3RpdGNoVGlsZXM9InN0aXRjaCIvPjwvZmlsdGVyPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbHRlcj0idXJsKCNuKSIvPjwvc3ZnPg==');
+}
+
+/* Utility Classes */
+.text-cyan {
+    color: var(--acid-cyan);
+}
+
+.text-red {
+    color: var(--alarm-red);
+}
+
+.text-green {
+    color: var(--toxic-green);
+}
+
+.text-amber {
+    color: var(--amber);
+}
+
+.border-glow-cyan {
+    border-color: var(--acid-cyan);
+    box-shadow: var(--glow-cyan);
+}
+
+.border-glow-red {
+    border-color: var(--alarm-red);
+    box-shadow: var(--glow-red);
+}

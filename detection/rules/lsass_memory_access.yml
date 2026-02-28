@@ -1,0 +1,10 @@
+title: LSASS Memory Access
+level: critical
+logsource:
+    category: process_access
+    product: windows
+detection:
+    selection:
+        TargetImage|endswith: 'lsass.exe'
+        GrantedAccess: '0x1F0FFF'
+    condition: selection

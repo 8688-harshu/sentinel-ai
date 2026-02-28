@@ -1,0 +1,11 @@
+title: Shadow Copy Deletion
+level: critical
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        CommandLine|contains:
+            - 'vssadmin delete shadows'
+            - 'wmic shadowcopy delete'
+    condition: selection

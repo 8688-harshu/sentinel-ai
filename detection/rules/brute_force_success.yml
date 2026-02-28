@@ -1,0 +1,12 @@
+title: Brute Force Success
+level: high
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4624
+        LogonType: 3
+    filter:
+        TargetUserName|contains: 'SYSTEM'
+    condition: selection and not filter

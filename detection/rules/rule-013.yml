@@ -1,0 +1,8 @@
+detection:
+  selection:
+    raw_log: <script>
+id: rule-013
+level: medium
+tags:
+- attack.t1189
+title: XSS Attack

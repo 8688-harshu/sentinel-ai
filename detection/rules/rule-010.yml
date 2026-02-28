@@ -1,0 +1,10 @@
+detection:
+  selection:
+    raw_log:
+    - 'sudo '
+    - runas
+id: rule-010
+level: high
+tags:
+- attack.t1068
+title: Privilege Escalation

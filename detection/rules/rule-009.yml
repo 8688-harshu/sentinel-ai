@@ -1,0 +1,8 @@
+detection:
+  selection:
+    snort_id: '999999'
+id: rule-009
+level: critical
+tags:
+- attack.t1078
+title: Honeytoken Access

@@ -1,0 +1,10 @@
+detection:
+  selection:
+    raw_log:
+    - UNION SELECT
+    - OR 1=1
+id: rule-005
+level: high
+tags:
+- attack.t1190
+title: SQL Injection Pattern

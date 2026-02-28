@@ -1,0 +1,10 @@
+title: Honeytoken File Access
+level: critical
+logsource:
+    product: linux
+    service: auditd
+detection:
+    selection:
+        type: 'PATH'
+        name|contains: 'honeytoken'
+    condition: selection

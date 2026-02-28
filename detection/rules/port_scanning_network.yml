@@ -1,0 +1,10 @@
+title: Port Scanning (Network)
+level: medium
+logsource:
+    product: zeek
+    service: conn
+detection:
+    selection:
+        conn_state: 'S0' # SYN sent, no reply
+        history: 'S'
+    condition: selection

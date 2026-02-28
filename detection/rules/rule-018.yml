@@ -1,0 +1,8 @@
+detection:
+  selection:
+    raw_log: 'wmic '
+id: rule-018
+level: medium
+tags:
+- attack.t1047
+title: WMI Execution

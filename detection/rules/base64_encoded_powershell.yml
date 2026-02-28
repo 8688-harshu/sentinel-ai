@@ -1,0 +1,9 @@
+title: Base64 Encoded PowerShell
+level: medium
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        CommandLine|re: 'FromBase64String'
+    condition: selection

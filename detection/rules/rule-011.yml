@@ -1,0 +1,8 @@
+detection:
+  selection:
+    raw_log: PSEXECVC
+id: rule-011
+level: high
+tags:
+- attack.t1570
+title: Lateral Movement (PsExec)

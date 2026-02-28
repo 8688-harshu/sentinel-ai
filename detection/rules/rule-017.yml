@@ -1,0 +1,8 @@
+detection:
+  selection:
+    raw_log: schtasks /create
+id: rule-017
+level: low
+tags:
+- attack.t1053.005
+title: Scheduled Task Creation

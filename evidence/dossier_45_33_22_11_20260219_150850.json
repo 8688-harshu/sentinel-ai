@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-02-19T15:08:50.065525+00:00",
+  "attacker_ip": "45.33.22.11",
+  "profile": {
+    "ip": "45.33.22.11",
+    "country": "United States",
+    "isp": "Akamai Technologies, Inc.",
+    "asn": "AS63949 Akamai Connected Cloud",
+    "threat_sources": [],
+    "region": "Texas",
+    "city": "Richardson",
+    "org": "Linode"
+  },
+  "intel": {
+    "local_tip": {
+      "malicious": false,
+      "confidence": 0.0,
+      "sources": [],
+      "tags": []
+    }
+  },
+  "pcap_evidence": "C:\\Users\\SRI RAM\\.gemini\\antigravity\\scratch\\sentinel_ai\\evidence\\pcap_45_33_22_11_20260219_150849.pcap",
+  "playbook": "honeytoken_triggered",
+  "classification": "SENSITIVE \u2014 Handle per IR policy"
+}

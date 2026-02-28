@@ -1,0 +1,8 @@
+title: Outbound Tor Exit Node
+level: high
+logsource:
+    product: firewall
+detection:
+    selection:
+        dst_ip|contains: '192.0.2.1' # Placeholder for threat intel list
+    condition: selection

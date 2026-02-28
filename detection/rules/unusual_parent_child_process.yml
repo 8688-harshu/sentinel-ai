@@ -1,0 +1,10 @@
+title: Unusual Parent-Child Process
+level: high
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        ParentImage|endswith: 'winword.exe'
+        Image|endswith: 'cmd.exe'
+    condition: selection

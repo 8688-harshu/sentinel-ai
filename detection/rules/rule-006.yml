@@ -1,0 +1,8 @@
+detection:
+  selection:
+    snort_id: '1000001'
+id: rule-006
+level: medium
+tags:
+- attack.t1046
+title: Port Scanning Activity

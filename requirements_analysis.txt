@@ -1,0 +1,9 @@
+scikit-learn
+numpy
+pyyaml
+aiohttp
+aiofiles
+cryptography
+joblib
+pandas
+scipy

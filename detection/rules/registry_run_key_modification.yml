@@ -1,0 +1,9 @@
+title: Registry Run Key Modification
+level: high
+logsource:
+    product: windows
+    service: sysmon
+detection:
+    selection:
+        TargetObject|contains: 'CurrentVersion\Run'
+    condition: selection

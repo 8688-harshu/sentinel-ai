@@ -1,0 +1,9 @@
+title: DNS Tunneling
+level: high
+logsource:
+    product: zeek
+    service: dns
+detection:
+    selection:
+        query|re: '[a-zA-Z0-9]{50,}\.com'
+    condition: selection

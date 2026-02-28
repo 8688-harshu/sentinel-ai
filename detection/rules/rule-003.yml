@@ -1,0 +1,10 @@
+detection:
+  selection:
+    raw_log:
+    - mimikatz
+    - sekurlsa
+id: rule-003
+level: critical
+tags:
+- attack.t1003
+title: Mimikatz Detection

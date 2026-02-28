@@ -1,0 +1,9 @@
+detection:
+  selection:
+    event_type: email_received
+    raw_log: urgent
+id: rule-020
+level: medium
+tags:
+- attack.t1566
+title: Phishing Indicators

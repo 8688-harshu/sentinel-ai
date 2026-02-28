@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-02-21T21:56:47.730854+00:00",
+  "attacker_ip": "192.168.68.132",
+  "profile": {
+    "ip": "192.168.68.132",
+    "country": "?",
+    "isp": "?",
+    "asn": "?",
+    "threat_sources": [],
+    "region": "?",
+    "city": "?",
+    "org": "?"
+  },
+  "intel": {
+    "local_tip": {
+      "malicious": false,
+      "confidence": 0.0,
+      "sources": [],
+      "tags": []
+    }
+  },
+  "pcap_evidence": "C:\\Users\\SRI RAM\\.gemini\\antigravity\\scratch\\sentinel_ai\\evidence\\pcap_192_168_68_132_20260221_215615.pcap",
+  "playbook": "honeytoken_triggered",
+  "classification": "SENSITIVE \u2014 Handle per IR policy"
+}
